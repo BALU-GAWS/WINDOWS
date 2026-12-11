@@ -1,2 +1,7 @@
 
 2nd changed 
+<<<<<<< HEAD
+=======
+Changed to test it
+checking rebase commond
+>>>>>>> 413feae08c10de6e7c1253dfec45f89fed39211e
